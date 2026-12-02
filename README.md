@@ -10,20 +10,20 @@ Add to your app's `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/Fiskher/fish-vision-ar-spm.git", from: "0.1.0"),
+    .package(url: "https://github.com/Fiskher/fish-vision-ar-spm.git", from: "0.4.8"),
 ]
 ```
 
 Or in Xcode: `File → Add Package Dependencies…` → paste `https://github.com/Fiskher/fish-vision-ar-spm.git`.
 
-Then add the `FishVisionAR` product to your app target's *Frameworks, Libraries, and Embedded Content* section.
+Then add the `FishVisionAR` product to your app target's *Frameworks, Libraries, and Embedded Content* section. This repository is public — no repository credentials or `~/.netrc` setup are needed; the license key is what enables scanning.
 
 ## Requirements
 
 - **iOS 17.0+**
-- **Physical device** for AR features (the iOS Simulator builds and runs unit tests, but `ARScannerView` needs real-device camera + ARKit).
+- **Physical device** for AR features. The XCFramework includes device (`arm64`) and Simulator (`arm64` + `x86_64`) slices, so apps build and run in the Simulator, including on Apple Silicon Macs — but `ARScannerView` needs a real-device camera + ARKit.
 - **`NSCameraUsageDescription`** in the consuming app's `Info.plist`.
-- A **license key** supplied at license activation. Pre-release builds accept any non-empty string as a placeholder.
+- A **license key** supplied at license activation, bound to your app's bundle identifier and validated against the FishVisionAR license backend.
 
 ## Quick start
 
@@ -50,7 +50,7 @@ struct ScanScreen: View {
 }
 ```
 
-The full integration guide, public-API reference, and runnable example app are provided with every license activation.
+The full integration guide and public-API reference are provided with every license activation. A runnable example app is at [Fiskher/fish-vision-ar-example-ios](https://github.com/Fiskher/fish-vision-ar-example-ios).
 
 ## License
 
