@@ -22,8 +22,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "FishVisionAR",
-            url: "https://github.com/Fiskher/fish-vision-ar-spm/releases/download/0.5.0/FishVisionAR.xcframework.zip",
-            checksum: "88e98e6aabd3996ec7a312db4bb3f62f1cfd27e31e568b593bf73f790eb070a7"
+            url: "https://github.com/Fiskher/fish-vision-ar-spm/releases/download/0.5.1/FishVisionAR.xcframework.zip",
+            checksum: "a0d44c7431d0e22e892178f29cb3c56df7ce0173131a2f14e6169686cb26c169"
         ),
     ]
 )
